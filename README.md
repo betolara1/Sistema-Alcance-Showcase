@@ -9,9 +9,23 @@
 ![Bootstrap](https://img.shields.io/badge/Bootstrap_5-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![OAuth2](https://img.shields.io/badge/OAuth2-API_REST-000000?style=for-the-badge&logo=auth0&logoColor=white)
 
-> 🔒 **Código privado**: sistema desenvolvido para um cliente como freelancer. Este repositório apresenta o projeto: problema, solução e arquitetura. Posso demonstrar o código em entrevista.
+> 🔒 **Código privado**: sistema desenvolvido para um cliente como freelancer. Este repositório apresenta o projeto: problema, solução, arquitetura e telas. Posso demonstrar o código em entrevista.
 
 </div>
+
+---
+
+## 📸 Telas
+
+> Telas capturadas rodando o sistema localmente com dados fictícios. A API da Transvale foi substituída por um simulador local; nomes, CPFs e placas são inventados.
+
+| Consulta de motorista (semáforo de risco) | Consulta em lote: verde, amarelo e vermelho |
+|---|---|
+| ![Consulta](assets/consulta-motorista.png) | ![Lote](assets/consulta-lote.png) |
+
+| Empresas cadastradas | Login |
+|---|---|
+| ![Empresas](assets/empresas.png) | ![Login](assets/login.png) |
 
 ---
 
